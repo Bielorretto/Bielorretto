@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="330" viewBox="0 0 590 330" role="img" aria-label="Ma stack : Python 56 %, HTML 17 %, TypeScript 17 %, Autres 9 %"><title>Ma stack : Python 56 %, HTML 17 %, TypeScript 17 %, Autres 9 %</title>
+<style>
+.drift{transform-box:fill-box;animation:drift linear infinite}
+@keyframes drift{to{transform:translateX(-50%)}}
+.bubble{fill:url(#bub);stroke:#D2EBFF;stroke-opacity:.55;animation:rise linear infinite}
+@keyframes rise{0%{transform:translateY(0);opacity:0}10%{opacity:.8}100%{transform:translateY(-420px);opacity:0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><radialGradient id="bub" cx=".32" cy=".28" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".5"/>
+<stop offset=".6" stop-color="#fff" stop-opacity=".04"/></radialGradient></defs><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#172E58"/><stop offset=".4" stop-color="#22427C"/>
+<stop offset=".75" stop-color="#2F5598"/><stop offset="1" stop-color="#4170BA"/></linearGradient>
+<radialGradient id="glow" cx=".3" cy=".3" r=".6"><stop offset="0" stop-color="#5A96FF" stop-opacity=".22"/>
+<stop offset="1" stop-color="#5A96FF" stop-opacity="0"/></radialGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C8E4FF" stop-opacity=".10"/>
+<stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#C8E4FF" stop-opacity=".05"/></linearGradient>
+<clipPath id="card"><rect width="590" height="330" rx="28"/></clipPath></defs><rect width="590" height="330" rx="28" fill="url(#bg)"/>
+<rect width="590" height="330" rx="28" fill="url(#glow)"/>
+<rect width="590" height="330" rx="28" fill="url(#sheen)"/>
+<rect x=".5" y=".5" width="589" height="329" rx="27.5" fill="none" stroke="#E1F0FF" stroke-opacity=".35"/>
+<path d="M2 148 V30 A28 28 0 0 1 30 2 H266" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.5" stroke-linecap="round"/>
+<g clip-path="url(#card)"><g transform="translate(0 200)"><path class="drift" style="animation-duration:30s;animation-direction:normal" d="M0 70.0 Q147.5 30.0 295.0 70.0 T590 70.0 T885.0 70.0 T1180 70.0 V140 H0 Z" fill="rgb(110,175,255)" fill-opacity=".05" stroke="rgb(110,175,255)" stroke-opacity=".22" stroke-width="1.5"/></g></g>
+<g transform="translate(52 41)" fill="none" stroke="#A8D0FF" stroke-width="2" stroke-linecap="round"><path d="M4 17l6-5-6-5"/><path d="M12 19h8"/></g><text x="86" y="58" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#fff">Ma stack</text>
+<line x1="52" y1="78" x2="538" y2="78" stroke="#fff" stroke-opacity=".18"/>
+<text x="52" y="112" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#fff">Python</text>
+<text x="538" y="112" text-anchor="end" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#4FD8F5">56 %</text>
+<rect x="52" y="124" width="486" height="8" rx="4" fill="#fff" fill-opacity=".1"/>
+<rect x="52" y="124" width="271.4" height="8" rx="4" fill="#4FD8F5" filter="url(#g0)">
+<animate attributeName="width" from="0" to="271.4" dur="1.6s" begin="0.20s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0 0 .2 1"/></rect>
+<filter id="g0" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur in="SourceGraphic" stdDeviation="3" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><text x="52" y="168" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#fff">HTML</text>
+<text x="538" y="168" text-anchor="end" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#8EF0C8">17 %</text>
+<rect x="52" y="180" width="486" height="8" rx="4" fill="#fff" fill-opacity=".1"/>
+<rect x="52" y="180" width="84.5" height="8" rx="4" fill="#8EF0C8" filter="url(#g1)">
+<animate attributeName="width" from="0" to="84.5" dur="1.6s" begin="0.35s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0 0 .2 1"/></rect>
+<filter id="g1" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur in="SourceGraphic" stdDeviation="3" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><text x="52" y="224" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#fff">TypeScript</text>
+<text x="538" y="224" text-anchor="end" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FFD08A">17 %</text>
+<rect x="52" y="236" width="486" height="8" rx="4" fill="#fff" fill-opacity=".1"/>
+<rect x="52" y="236" width="84.1" height="8" rx="4" fill="#FFD08A" filter="url(#g2)">
+<animate attributeName="width" from="0" to="84.1" dur="1.6s" begin="0.50s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0 0 .2 1"/></rect>
+<filter id="g2" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur in="SourceGraphic" stdDeviation="3" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><text x="52" y="280" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#fff">Autres</text>
+<text x="538" y="280" text-anchor="end" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FFA8B2">9 %</text>
+<rect x="52" y="292" width="486" height="8" rx="4" fill="#fff" fill-opacity=".1"/>
+<rect x="52" y="292" width="45.9" height="8" rx="4" fill="#FFA8B2" filter="url(#g3)">
+<animate attributeName="width" from="0" to="45.9" dur="1.6s" begin="0.65s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0 0 .2 1"/></rect>
+<filter id="g3" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur in="SourceGraphic" stdDeviation="3" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</svg>

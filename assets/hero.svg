@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Mouhammed El Amine Diouf — Passionné d'entrepreneuriat et de code."><title>Mouhammed El Amine Diouf — Passionné d'entrepreneuriat et de code.</title>
+<style>
+.drift{transform-box:fill-box;animation:drift linear infinite}
+@keyframes drift{to{transform:translateX(-50%)}}
+.bubble{fill:url(#bub);stroke:#D2EBFF;stroke-opacity:.55;animation:rise linear infinite}
+@keyframes rise{0%{transform:translateY(0);opacity:0}10%{opacity:.8}100%{transform:translateY(-420px);opacity:0}}
+.bob{animation:bob 4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-8px)}}@keyframes blink{50%{opacity:0}}.type{transform-box:fill-box;transform-origin:left;animation:type 7.53s infinite}@keyframes type{0%,7.97%{transform:scaleX(0);animation-timing-function:steps(39,end)}46.84%,100%{transform:scaleX(1)}}.caret{animation:caret 7.53s infinite,blink 1s step-end infinite}@keyframes caret{0%,7.97%{transform:translateX(0);animation-timing-function:steps(39,end)}46.84%,100%{transform:translateX(468.0px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><radialGradient id="bub" cx=".32" cy=".28" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".5"/>
+<stop offset=".6" stop-color="#fff" stop-opacity=".04"/></radialGradient></defs>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#172E58"/><stop offset=".4" stop-color="#22427C"/>
+<stop offset=".75" stop-color="#2F5598"/><stop offset="1" stop-color="#4170BA"/></linearGradient>
+<radialGradient id="glow" cx=".3" cy=".3" r=".6"><stop offset="0" stop-color="#5A96FF" stop-opacity=".22"/>
+<stop offset="1" stop-color="#5A96FF" stop-opacity="0"/></radialGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C8E4FF" stop-opacity=".10"/>
+<stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#C8E4FF" stop-opacity=".05"/></linearGradient>
+<clipPath id="card"><rect width="1200" height="340" rx="28"/></clipPath><clipPath id="type"><rect class="type" x="90" y="200" height="32" width="468.0"/></clipPath></defs>
+<rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="28" fill="url(#glow)"/>
+<rect width="1200" height="340" rx="28" fill="url(#sheen)"/>
+<rect x=".5" y=".5" width="1199" height="339" rx="27.5" fill="none" stroke="#E1F0FF" stroke-opacity=".35"/>
+<path d="M2 153 V30 A28 28 0 0 1 30 2 H540" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.5" stroke-linecap="round"/>
+<g clip-path="url(#card)">
+<g transform="translate(0 40)"><path class="drift" style="animation-duration:38s;animation-direction:normal" d="M0 80.0 Q300.0 10.0 600.0 80.0 T1200 80.0 T1800.0 80.0 T2400 80.0 V160 H0 Z" fill="rgb(150,205,255)" fill-opacity=".05" stroke="rgb(150,205,255)" stroke-opacity=".22" stroke-width="1.5"/></g>
+<g transform="translate(0 190)"><path class="drift" style="animation-duration:52s;animation-direction:reverse" d="M0 75.0 Q300.0 15.0 600.0 75.0 T1200 75.0 T1800.0 75.0 T2400 75.0 V150 H0 Z" fill="rgb(110,175,255)" fill-opacity=".05" stroke="rgb(110,175,255)" stroke-opacity=".22" stroke-width="1.5"/></g>
+<circle class="bubble" cx="0" cy="352" r="8.4" style="animation-duration:11.9s;animation-delay:-2.5s"/>
+<circle class="bubble" cx="875" cy="352" r="5.7" style="animation-duration:12.3s;animation-delay:-9.2s"/>
+<circle class="bubble" cx="906" cy="352" r="5.8" style="animation-duration:15.8s;animation-delay:-10.1s"/>
+<circle class="bubble" cx="980" cy="352" r="3.7" style="animation-duration:12.7s;animation-delay:-9.0s"/>
+<circle class="bubble" cx="838" cy="352" r="2.4" style="animation-duration:15.8s;animation-delay:-7.4s"/>
+<circle class="bubble" cx="1107" cy="352" r="7.7" style="animation-duration:10.2s;animation-delay:-5.2s"/>
+<circle class="bubble" cx="1108" cy="352" r="6.8" style="animation-duration:15.4s;animation-delay:-8.9s"/>
+<circle class="bubble" cx="1094" cy="352" r="8.4" style="animation-duration:12.7s;animation-delay:-4.3s"/>
+<circle class="bubble" cx="1005" cy="352" r="4.3" style="animation-duration:10.5s;animation-delay:-3.1s"/>
+<circle class="bubble" cx="514" cy="352" r="4.1" style="animation-duration:18.4s;animation-delay:-10.2s"/>
+<circle class="bubble" cx="875" cy="352" r="8.1" style="animation-duration:9.6s;animation-delay:-2.6s"/>
+<circle class="bubble" cx="673" cy="352" r="5.6" style="animation-duration:13.2s;animation-delay:-2.5s"/>
+<circle class="bubble" cx="1091" cy="352" r="2.4" style="animation-duration:12.7s;animation-delay:-4.4s"/>
+<circle class="bubble" cx="797" cy="352" r="8.5" style="animation-duration:14.1s;animation-delay:-2.3s"/>
+<circle class="bubble" cx="487" cy="352" r="4.0" style="animation-duration:12.6s;animation-delay:-5.4s"/>
+<circle class="bubble" cx="399" cy="352" r="5.7" style="animation-duration:15.1s;animation-delay:-3.5s"/>
+</g>
+<text x="64" y="104" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2" fill="#A8D0FF">BIELORRETTO / README.MD</text>
+<text x="64" y="170" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1" fill="#fff">Mouhammed El Amine <tspan fill="#4FD8F5">Diouf</tspan></text>
+<text x="64" y="222" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="20" fill="#8EF0C8">~</text>
+<text x="90" y="222" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="20" fill="#fff" fill-opacity=".92" clip-path="url(#type)">Passionné d'entrepreneuriat et de code.</text>
+<rect class="caret" x="90" y="204" width="2.5" height="24" fill="#4FD8F5"/>
+<g transform="translate(1030 168)"><g class="bob">
+<g transform="scale(2.4)" fill="none" stroke-linecap="round">
+<g stroke="#4FD8F5" stroke-width="1.6" opacity=".7"><path d="M-14 -30 A32 32 0 0 1 12 -31"/><path d="M31 -6 A32 32 0 0 1 27 14"/><path d="M-10 31 A32 32 0 0 1 -28 18"/></g>
+<path d="M0 -24 C10 -11 17 -2 17 7 A17 17 0 0 1 -17 7 C-17 -2 -10 -11 0 -24 Z" fill="#4FD8F5" fill-opacity=".18" stroke="#4FD8F5" stroke-width="1.6"/>
+<path d="M-8 9 A8 8 0 0 0 0 16" stroke="#8EF0C8" stroke-width="2"/></g></g></g>
+</svg>

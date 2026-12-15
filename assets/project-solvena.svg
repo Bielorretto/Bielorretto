@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="190" viewBox="0 0 390 190" role="img" aria-label="Solvena — Suivi de prévention ICOPE pour les personnes âgées : assistant vocal au téléphone et tableau de bord pour le médecin."><title>Solvena — Suivi de prévention ICOPE pour les personnes âgées : assistant vocal au téléphone et tableau de bord pour le médecin.</title>
+<style>
+.drift{transform-box:fill-box;animation:drift linear infinite}
+@keyframes drift{to{transform:translateX(-50%)}}
+.bubble{fill:url(#bub);stroke:#D2EBFF;stroke-opacity:.55;animation:rise linear infinite}
+@keyframes rise{0%{transform:translateY(0);opacity:0}10%{opacity:.8}100%{transform:translateY(-420px);opacity:0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><radialGradient id="bub" cx=".32" cy=".28" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".5"/>
+<stop offset=".6" stop-color="#fff" stop-opacity=".04"/></radialGradient></defs><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#172E58"/><stop offset=".4" stop-color="#22427C"/>
+<stop offset=".75" stop-color="#2F5598"/><stop offset="1" stop-color="#4170BA"/></linearGradient>
+<radialGradient id="glow" cx=".3" cy=".3" r=".6"><stop offset="0" stop-color="#5A96FF" stop-opacity=".22"/>
+<stop offset="1" stop-color="#5A96FF" stop-opacity="0"/></radialGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C8E4FF" stop-opacity=".10"/>
+<stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#C8E4FF" stop-opacity=".05"/></linearGradient>
+<clipPath id="card"><rect width="390" height="190" rx="28"/></clipPath></defs><rect width="390" height="190" rx="28" fill="url(#bg)"/>
+<rect width="390" height="190" rx="28" fill="url(#glow)"/>
+<rect width="390" height="190" rx="28" fill="url(#sheen)"/>
+<rect x=".5" y=".5" width="389" height="189" rx="27.5" fill="none" stroke="#E1F0FF" stroke-opacity=".35"/>
+<path d="M2 86 V30 A28 28 0 0 1 30 2 H176" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="38" cy="46" r="6" fill="#8EF0C8"/><circle cx="38" cy="46" r="10" fill="#8EF0C8" fill-opacity=".25"/>
+<text x="56" y="52" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#fff">Solvena</text>
+<text x="32" y="88" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#fff" fill-opacity=".85"><tspan x="32" dy="0">Suivi de prévention ICOPE pour les personnes</tspan><tspan x="32" dy="21">âgées : assistant vocal au téléphone et</tspan><tspan x="32" dy="21">tableau de bord pour le médecin.</tspan></text>
+<text x="32" y="166" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#A8D0FF">Python</text>
+</svg>
